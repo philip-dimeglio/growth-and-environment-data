@@ -1,0 +1,8 @@
+OWID energy data -- download provenance
+source_url    : https://raw.githubusercontent.com/owid/energy-data/master/owid-energy-data.csv
+downloaded_at : 2026-06-22 14:55:32 EDT
+file          : data/raw/owid-energy-data.csv
+size_bytes    : 9229369
+n_rows        : 23377
+n_cols        : 130
+md5           : 15cc34e92a38566901184cfd9df2ffee
