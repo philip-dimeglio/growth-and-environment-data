@@ -1,0 +1,23 @@
+### macOS ###
+.DS_Store
+
+### R ###
+.Rhistory
+.RData
+.RDataTmp
+.Ruserdata
+.Rproj.user/
+*_cache/
+
+### Python ###
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+### Editor ###
+.vscode/
+
+### Derived artifacts ###
+# Rendered from README.md (e.g. VS Code / pandoc export); regenerable, don't commit
+README.html
