@@ -137,4 +137,19 @@ Variables in `data/processed/panel.csv`:
 
 ## License
 
-TBD (e.g., MIT for code; note each data source's license in the provenance table above).
+This repository mixes original code with redistributed third-party data, which carry
+different licenses:
+
+- **Code** (everything in `code/`, plus the README and scaffolding): MIT License — see
+  [`LICENSE`](LICENSE). Copyright (c) 2026 Philip DiMeglio.
+- **Data** (the files in `data/`): retain their original licenses, both Creative Commons
+  Attribution 4.0 International (CC BY 4.0):
+  - Penn World Table 10.01 (`data/raw/pwt1001_full.csv`) — Feenstra, Inklaar & Timmer
+    (2015), "The Next Generation of the Penn World Table," *American Economic Review*
+    105(10): 3150–3182; obtained via the `pwt10` R package. CC BY 4.0.
+  - Our World in Data energy dataset (`data/raw/owid-energy-data.csv`), built on the
+    Energy Institute *Statistical Review of World Energy*. CC BY 4.0.
+
+CC BY 4.0 permits reuse and redistribution **with attribution**; cite the sources in the
+provenance table above when using the data. The MIT license applies only to the code, not
+to the underlying data.
